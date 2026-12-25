@@ -2,10 +2,12 @@
 
 I build the software companies run on: backend systems, cloud infrastructure, automation and AI integrations. I'm a software engineer in Poland and the founder of [Cyfroład](https://xn--cyfroad-rjb.pl/en).
 
-Most of my work is in private repositories, because it belongs to clients. [kiril.pl](https://kiril.pl) explains how two of those systems work without naming anyone:
+Most of my work is in private repositories, because it belongs to clients. [kiril.pl](https://kiril.pl) shows how it works:
 
-- [Case management for an immigration office](https://kiril.pl/work/case-management/)
-- [Employment documents for several companies](https://kiril.pl/work/employment-documents/)
+- **Biuro Granica:** [case management for an immigration office](https://kiril.pl/work/case-management/)
+- **Syvak:** [employment documents for several companies](https://kiril.pl/work/employment-documents/)
+- **Phillips:** staffing for the production floor, in place of four Excel workbooks
+- **SSF Bespoke:** custom furniture orders, from quote to installation
 
 ## Code you can read
 
