@@ -1,43 +1,22 @@
-# Hi, I'm Kiril 👋
-Backend Developer from Poland.
+# Kiril Shynkarenko
 
-💼 1+ year of professional IT experience
-🚀 4 production CRM systems deployed
-⚡ Python / Django / PostgreSQL
-☁️ AWS Cloud
-🐳 Docker
-🔌 REST APIs
-🎓 AWS Certified AI Practitioner
+I design, build and run the software businesses work in: backend systems, cloud infrastructure, automation and AI integrations. I'm a software engineer in Poland and the founder of [Cyfroład](https://xn--cyfroad-rjb.pl/en).
 
-## Currently
-* Improving and maintaining commercial CRM systems
-* Developing backend solutions for businesses
-* Preparing for AWS Certified Cloud Practitioner
+Most of my work is in private repositories, because it belongs to clients. [kiril.pl](https://kiril.pl) explains how two of those systems work without naming anyone:
 
-## Professional Experience
-* IT Administrator & Backend dev at YURT GROUP Sp. z o.o.
-* Designed, developed and deployed custom CRM systems for real businesses
-* Built scalable backend systems, REST APIs and database-driven applications
+- [Case management for an immigration office](https://kiril.pl/work/case-management/)
+- [Employment documents for several companies](https://kiril.pl/work/employment-documents/)
 
-## Certifications
-<a href="https://www.credly.com/badges/fdc965d1-6093-4487-b4f3-8b3520102bb1/public_url">
-  <img src="assets/aws-ai-practitioner.png" alt="AWS Certified AI Practitioner" width="150"/>
-</a>
+## Code you can read
 
-## Featured Projects
-### Biuro Granica CRM
-Production CRM used by an immigration office to manage clients, cases and payments.
+**[LocalPro](https://github.com/KirilShy/LocalPro)** is a booking marketplace. PostgreSQL itself guarantees that a slot can't be booked twice and that a provider's slots never overlap. Django REST Framework, React, Terraform for AWS.
 
-### Poultry Company CRM
-Production CRM used by a poultry processing company to manage employees, contracts, payments and reports.
+**[Skryba](https://github.com/KirilShy/Skryba)** transcribes meetings on your own computer and marks the lines it may have misheard. A 35-minute meeting takes 2 min 41 s on an M2. FastAPI, Whisper on Apple and NVIDIA GPUs.
 
-### Helpdesk SaaS
-Ticket management platform with authentication, roles and REST API.
+**[secure-auth-api](https://github.com/KirilShy/secure-auth-api)** covers the parts of a login that are easy to get wrong: refresh token rotation, lockout, and equal timing for unknown accounts. FastAPI, PostgreSQL.
 
-### AWS File Upload API
-Secure file upload service using AWS S3, signed URLs and Docker.
+**[NS World Simulator](https://github.com/KirilShy/AI-Projects/tree/main/ns-world-simulator)** is a city where robots bid for work, and a local language model can take over as dispatcher. Unity, C#.
 
-## Links
-🌐 <a href="https://kiril.pl">kiril.pl</a>
-📧 [kiril@kiril.pl](mailto:kiril@kiril.pl)
-💼 <a href="https://www.linkedin.com/in/kiril-shynkarenko-476aa62a2">LinkedIn</a>
+## Contact
+
+[kiril@kiril.pl](mailto:kiril@kiril.pl) · [LinkedIn](https://www.linkedin.com/in/kiril-shynkarenko-476aa62a2) · [AWS Certified AI Practitioner](https://www.credly.com/badges/fdc965d1-6093-4487-b4f3-8b3520102bb1/public_url)
