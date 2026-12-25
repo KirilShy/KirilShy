@@ -1,6 +1,6 @@
 # Kiril Shynkarenko
 
-I design, build and run the software businesses work in: backend systems, cloud infrastructure, automation and AI integrations. I'm a software engineer in Poland and the founder of [Cyfroład](https://xn--cyfroad-rjb.pl/en).
+I build the software companies run on: backend systems, cloud infrastructure, automation and AI integrations. I'm a software engineer in Poland and the founder of [Cyfroład](https://xn--cyfroad-rjb.pl/en).
 
 Most of my work is in private repositories, because it belongs to clients. [kiril.pl](https://kiril.pl) explains how two of those systems work without naming anyone:
 
