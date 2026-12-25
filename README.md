@@ -40,4 +40,4 @@ Secure file upload service using AWS S3, signed URLs and Docker.
 ## Links
 🌐 <a href="https://kiril.pl">kiril.pl</a>
 📧 [kiril@kiril.pl](mailto:kiril@kiril.pl)
-💼 <a href="www.linkedin.com/in/kiril-shynkarenko-476aa62a2">LinkedIn</a>
+💼 <a href="https://www.linkedin.com/in/kiril-shynkarenko-476aa62a2">LinkedIn</a>
