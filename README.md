@@ -1,43 +1,26 @@
-# Hi, I'm Kiril 👋
-Backend Developer from Poland.
+# Kiril Shynkarenko
 
-💼 1+ year of professional IT experience
-🚀 4 production CRM systems deployed
-⚡ Python / Django / PostgreSQL
-☁️ AWS Cloud
-🐳 Docker
-🔌 REST APIs
-🎓 AWS Certified AI Practitioner
+I build the software companies run on: backend systems, cloud infrastructure, automation and AI integrations. I'm a software engineer in Poland and the founder of [Cyfroład](https://xn--cyfroad-rjb.pl/en).
 
-## Currently
-* Improving and maintaining commercial CRM systems
-* Developing backend solutions for businesses
-* Preparing for AWS Certified Cloud Practitioner
+Most of my work is in private repositories, because it belongs to clients. Some of the systems I've built:
 
-## Professional Experience
-* IT Administrator & Backend dev at YURT GROUP Sp. z o.o.
-* Designed, developed and deployed custom CRM systems for real businesses
-* Built scalable backend systems, REST APIs and database-driven applications
+- **Biuro Granica:** case management for an immigration office
+- **Yanolex:** employment documents for several companies
+- **Phillips Europe:** staffing for the production floor, in place of four Excel workbooks
+- **SSF Bespoke:** custom furniture orders, from quote to installation
 
-## Certifications
-<a href="https://www.credly.com/badges/fdc965d1-6093-4487-b4f3-8b3520102bb1/public_url">
-  <img src="assets/aws-ai-practitioner.png" alt="AWS Certified AI Practitioner" width="150"/>
-</a>
+These are only some of my clients. I build CRM systems, websites and automations for others too.
 
-## Featured Projects
-### Biuro Granica CRM
-Production CRM used by an immigration office to manage clients, cases and payments.
+## Code you can read
 
-### Poultry Company CRM
-Production CRM used by a poultry processing company to manage employees, contracts, payments and reports.
+**[LocalPro](https://github.com/KirilShy/LocalPro)** is a booking marketplace. PostgreSQL itself guarantees that a slot can't be booked twice. Django REST Framework, React, Terraform for AWS.
 
-### Helpdesk SaaS
-Ticket management platform with authentication, roles and REST API.
+**[Skryba](https://github.com/KirilShy/Skryba)** transcribes meetings on your own computer and labels who is speaking. A 35-minute meeting takes 2 min 41 s on an M2. FastAPI, Whisper on Apple and NVIDIA GPUs.
 
-### AWS File Upload API
-Secure file upload service using AWS S3, signed URLs and Docker.
+**[secure-auth-api](https://github.com/KirilShy/secure-auth-api)** covers the parts of a login that are easy to get wrong: refresh token rotation, lockout after failed attempts, and ending every session when the password changes. FastAPI, SQLite or PostgreSQL.
 
-## Links
-🌐 <a href="https://kiril.pl">kiril.pl</a>
-📧 [kiril@kiril.pl](mailto:kiril@kiril.pl)
-💼 <a href="https://www.linkedin.com/in/kiril-shynkarenko-476aa62a2">LinkedIn</a>
+**[NS World Simulator](https://github.com/KirilShy/AI-Projects/tree/main/ns-world-simulator)** is a city where robots bid for work, and a local language model can take over as dispatcher. Unity, C#.
+
+## Contact
+
+[kiril.pl](https://kiril.pl) · [kiril@kiril.pl](mailto:kiril@kiril.pl) · [LinkedIn](https://www.linkedin.com/in/kiril-shynkarenko-476aa62a2) · [AWS Certified AI Practitioner](https://www.credly.com/badges/fdc965d1-6093-4487-b4f3-8b3520102bb1/public_url)
