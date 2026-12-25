@@ -5,8 +5,8 @@ I build the software companies run on: backend systems, cloud infrastructure, au
 Most of my work is in private repositories, because it belongs to clients. [kiril.pl](https://kiril.pl) shows how it works:
 
 - **Biuro Granica:** [case management for an immigration office](https://kiril.pl/work/case-management/)
-- **Syvak:** [employment documents for several companies](https://kiril.pl/work/employment-documents/)
-- **Phillips:** staffing for the production floor, in place of four Excel workbooks
+- **Yanolex:** [employment documents for several companies](https://kiril.pl/work/employment-documents/)
+- **Phillips Europe:** staffing for the production floor, in place of four Excel workbooks
 - **SSF Bespoke:** custom furniture orders, from quote to installation
 
 ## Code you can read
